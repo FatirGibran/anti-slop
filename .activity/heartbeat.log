@@ -2915,3 +2915,4 @@
 [2026-04-30T10:17:12Z] repo=anti-slop status=backfill chunk=2 seq=365
 [2026-04-30T12:14:25Z] repo=anti-slop status=backfill chunk=2 seq=366
 [2026-05-01T02:38:20Z] repo=anti-slop status=backfill chunk=3 seq=1
+[2026-05-01T04:32:33Z] repo=anti-slop status=backfill chunk=3 seq=2
